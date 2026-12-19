@@ -24,7 +24,7 @@
   }
 
   h2.bibliography {
-    color: var(--global-divider-color);
+    color: var(--global-text-color);
     border-top: 1px solid var(--global-divider-color);
     padding-top: 1rem;
     margin-top: 2rem;
@@ -37,7 +37,7 @@
     margin-top: 0;
 
     li {
-      margin-bottom: 1rem;
+      margin-bottom: 1.8rem;
 
       .preview {
         display: inline-block;
@@ -48,6 +48,9 @@
 
         abbr {
           display: inline-block;
+          padding: 0.36rem 0.6rem;
+          font-size: 0.86rem;
+          box-shadow: none;
           background-color: var(--global-theme-color);
           margin-bottom: 0.5rem;
           color: var(--global-card-bg-color) !important;
@@ -68,7 +71,9 @@
       }
 
       .title {
-        font-weight: bolder;
+        font-weight: 500;
+        font-size: 1.07rem;
+        margin-bottom: 0.15rem;
       }
 
       .author {
@@ -101,9 +106,13 @@
       .links {
         a.btn {
           color: var(--global-text-color);
-          border: 1px solid var(--global-text-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
+          border: 1px solid var(--global-divider-color);
+          border-radius: 4px;
+          font-size: 0.875rem;
+          font-weight: 400;
+          text-transform: none;
+          padding-left: 0.75rem;
+          padding-right: 0.75rem;
           padding-top: 0.25rem;
           padding-bottom: 0.25rem;
           margin-left: 0;

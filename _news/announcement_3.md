@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2016-01-15 07:59:00-0400
+date: 2026-09-15 12:00:00+0000
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement with Markdown emoji! :sparkles: :smile:
+Explore [CoPA](https://copa-code-probe-adapt.pages.dev/), our work on how language agents test and revise code during play.

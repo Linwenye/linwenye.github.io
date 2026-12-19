@@ -1,65 +1,32 @@
 ---
 layout: page
-title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+title: projects
+description: Interactive agents, post-training and reasoning benchmarks
 nav: true
 nav_order: 3
-display_categories: [work, fun]
-horizontal: false
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
+## [CoPA](https://copa-code-probe-adapt.pages.dev/)
 
-{% else %}
+How can a language model adapt a program in the middle of a game? CoPA lets an agent run code for several steps, inspect the live environment and revise its strategy without restarting the episode.
 
-<!-- Display projects without categories -->
+[Interactive project page](https://copa-code-probe-adapt.pages.dev/) · [Manuscript on OpenReview](https://openreview.net/forum?id=zeF8echOqR)
 
-{% assign sorted_projects = site.projects | sort: "importance" %}
+## [SPoT](https://spot-post-training.pages.dev/)
 
-  <!-- Generate cards for each project -->
+A small correction to a student model’s reasoning can preserve much of what it already knows. SPoT pairs original and corrected traces and learns from both. The project page hosts a revised manuscript titled _Surgical Post-Training: Improving Reasoning While Mitigating Forgetting_.
 
-{% if page.horizontal %}
+[Project page](https://spot-post-training.pages.dev/) · [arXiv version](https://arxiv.org/abs/2603.01683) · [Revised PDF](https://spot-post-training.pages.dev/assets/spot-paper.pdf) · [Code](https://github.com/Visual-AI/SPoT) · [Model](https://huggingface.co/linius/Qwen3-8B-SPoT)
 
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
-</div>
+## [GAMEBoT](https://visual-ai.github.io/gamebot/)
+
+A model can pick the winning move for the wrong reason. GAMEBoT breaks down decisions in eight games into questions with answers that can be checked against the rules. The project page includes head-to-head game replays.
+
+[Project page](https://visual-ai.github.io/gamebot/) · [ACL Anthology](https://aclanthology.org/2025.acl-long.378/) · [arXiv](https://arxiv.org/abs/2412.13602) · [Code](https://github.com/Visual-AI/GAMEBoT)
+
+## [ZeroBench](https://zerobench.github.io/)
+
+These visual puzzles test how multimodal models interpret images and reason about spatial relationships. Explore the questions, compare model performance and inspect the underlying data.
+
+[Project page](https://zerobench.github.io/) · [ICML proceedings](https://proceedings.mlr.press/v306/roberts26a.html) · [arXiv](https://arxiv.org/abs/2502.09696) · [Dataset](https://huggingface.co/datasets/jonathan-roberts1/zerobench)
