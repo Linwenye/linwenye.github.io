@@ -3,43 +3,28 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-about",
-    title: "about",
+    id: "nav-wenye-lin",
+    title: "Wenye Lin",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-publications",
-          title: "publications",
-          description: "Papers and preprints, with links to project pages and research artifacts.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/publications/";
-          },
-        },{id: "nav-projects",
-          title: "projects",
-          description: "Interactive agents, post-training and reasoning benchmarks",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/projects/";
-          },
-        },{id: "nav-cv",
-          title: "CV",
-          description: "Wenye Lin · 林文烨",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
-        },{id: "news-spot-is-on-arxiv-the-project-page-includes-the-revised-paper-code-and-model",
-          title: 'SPoT is on arXiv. The project page includes the revised paper, code and...',
+  },{id: "news-announcement-3",
+          title: 'Announcement_3',
           description: "",
-          section: "News",},{id: "news-zerobench-appeared-at-icml-2026",
-          title: 'ZeroBench appeared at ICML 2026.',
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_3/";
+            },},{id: "news-announcement-2",
+          title: 'Announcement_2',
           description: "",
-          section: "News",},{id: "news-explore-copa-our-work-on-how-language-agents-test-and-revise-code-during-play",
-          title: 'Explore CoPA, our work on how language agents test and revise code during...',
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2/";
+            },},{id: "news-announcement-1",
+          title: 'Announcement_1',
           description: "",
-          section: "News",},{
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_1/";
+            },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
