@@ -201,11 +201,22 @@ exclude:
   - _books/
   - _projects/
   - _teachings/
+  - assets/audio/epicaly-short-113909.mp3
+  - assets/video/tutorial_al_folio.mp4
+  - assets/video/pexels-engin-akyurt-6069112-960x540-30fps.mp4
+  - assets/rendercv/
+  - assets/bibliography/2018-12-22-distill.bib
+  - assets/json/table_data.json
   - assets/html/
   - assets/plotly/
   - assets/jupyter/
   - assets/pdf/example_pdf.pdf
   - assets/json/resume.json
+  - ANALYTICS.md
+  - QUICKSTART.md
+  - SEO.md
+  - TROUBLESHOOTING.md
+  - requirements.txt
   - AGENTS.md
   - CLAUDE.md
   - purgecss.config.js
