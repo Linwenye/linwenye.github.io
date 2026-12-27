@@ -1,0 +1,73 @@
+---
+---
+{% assign paper_url = entry.url %}
+{% unless paper_url %}{% assign paper_url = entry.doi | prepend: 'https://doi.org/' %}{% endunless %}
+<article class="record" id="{{ entry.anchor | default: entry.key }}">
+  <div class="venue">
+    {{ entry.abbr }}
+    {{ entry.year }}
+    {% if entry.presentation -%}
+      <span>{{ entry.presentation }}</span>
+    {%- endif %}
+  </div>
+  <div>
+    <h3>
+      <a href="{{ entry.website | default: paper_url }}">{{ entry.title }}</a>
+    </h3>
+    {% capture authors %}
+      {%- for person in entry.author_array -%}
+        {%- unless forloop.first -%}
+          {%- if forloop.length > 2 %}, {% else %} {% endif -%}
+          {%- if forloop.last %}and {% endif -%}
+        {%- endunless -%}
+        {%- if person.last == site.last_name and person.first == site.first_name -%}
+          <strong>{{ person.first }} {{ person.last }}</strong>
+        {%- else -%}
+          {{- person.first }} {{ person.last -}}
+        {%- endif -%}
+      {%- endfor -%}
+    {% endcapture %}
+    {% if entry.author_array.size > site.max_author_limit %}
+      <details class="authors">
+        <summary>
+          {{ entry.author_array.first.first }}
+          {{ entry.author_array.first.last }}, …, <strong>{{ site.title }}</strong>, …, {{ entry.author_array.last.first }}
+          {{ entry.author_array.last.last }}
+          <span>All {{ entry.author_array.size }} authors</span>
+        </summary>
+        <p>{{ authors }}</p>
+      </details>
+    {% else %}
+      <p class="authors">{{ authors }}</p>
+    {% endif %}
+    <div class="resources">
+      {% if entry.url %}
+        <a href="{{ entry.url }}">{{ entry.resource | default: 'Proceedings' }}</a>
+      {% else %}
+        <a href="{{ paper_url }}">DOI</a>
+      {% endif %}
+      {% if entry.pdf -%}
+        <a href="{{ entry.pdf }}">PDF</a>
+      {%- endif %}
+      {% if entry.arxiv -%}
+        <a href="https://arxiv.org/abs/{{ entry.arxiv }}">{{ entry.arxiv_label | default: 'arXiv' }}</a>
+      {%- endif %}
+      {% if entry.website -%}
+        <a href="{{ entry.website }}">Project</a>
+      {%- endif %}
+      {% if entry.code -%}
+        <a href="{{ entry.code }}">Code</a>
+      {%- endif %}
+      {% if entry.model -%}
+        <a href="{{ entry.model }}">Model</a>
+      {%- endif %}
+      {% if entry.dataset -%}
+        <a href="{{ entry.dataset }}">Dataset</a>
+      {%- endif %}
+      <details class="citation">
+        <summary>BibTeX</summary>
+        <pre>{{ entry.bibtex | hideCustomBibtex | escape }}</pre>
+      </details>
+    </div>
+  </div>
+</article>

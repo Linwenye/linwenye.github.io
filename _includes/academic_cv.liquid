@@ -1,0 +1,26 @@
+{% for group in site.data.academic_cv %}
+  <h3>{{ group.heading }}</h3>
+  <ul class="appointments">
+    {% for item in group.entries %}
+      <li>
+        <strong>{{ item.name }}</strong>
+        <span class="dates">{{ item.dates }}</span>
+        <div>{{ item.role }}</div>
+        {% if item.detail %}
+          <div>{{ item.detail }}</div>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endfor %}
+<h3>Academic Service</h3>
+<p>
+  <a href="https://icml.cc/Conferences/2026/ProgramCommittee#gold">Gold Reviewer</a>, ICML 2026<br>
+  Reviewer for ICML (2025, 2026), AAAI (2024), and EMNLP (2023)
+</p>
+<h3>Teaching</h3>
+<p>Teaching assistant at the University of Hong Kong</p>
+<ul class="courses">
+  <li>Natural Language Processing <span class="dates">2023–2026</span></li>
+  <li>Advanced Statistical Modeling <span class="dates">2024–2026</span></li>
+</ul>

@@ -1,0 +1,25 @@
+- heading: Education
+  entries:
+    - name: The University of Hong Kong
+      role: Ph.D. student in Artificial Intelligence, School of Computing and Data Science
+      dates: Sep 2023 – Present
+    - name: Tsinghua University
+      role: M.S. in Computer Technology, Shenzhen International Graduate School
+      detail: Advised by Prof. Hai-Tao Zheng
+      dates: Aug 2020 – Jul 2023
+    - name: Nanjing University
+      role: B.S. in Software Engineering
+      dates: Sep 2015 – Jun 2019
+
+- heading: Research Internships
+  entries:
+    - name: ByteDance
+      role: GMPT · Autonomous agents
+      dates: May – Aug 2026
+    - name: Ant Group
+      role: Bailing LLM Team · Language model post-training
+      dates: Oct 2025 – Mar 2026
+    - name: Tencent AI Lab
+      role: NLP Group · Knowledge distillation
+      detail: Mentored by Lemao Liu
+      dates: Sep 2021 – Aug 2022

@@ -10,7 +10,7 @@ email: linius@connect.hku.hk
 
 contact_note:
 description: >
-  Wenye Lin is a PhD student at the University of Hong Kong working on language model reasoning, post-training and agents that learn through interaction.
+  Wenye Lin (林文烨), Ph.D. student at the University of Hong Kong. Research on large language models, reasoning, reinforcement learning, and autonomous agents.
 footer_text: >
   Built with <a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
   Hosted on <a href="https://pages.github.com/">GitHub Pages</a>.
@@ -201,6 +201,9 @@ exclude:
   - _books/
   - _projects/
   - _teachings/
+  - assets/html/
+  - assets/plotly/
+  - assets/jupyter/
   - assets/pdf/example_pdf.pdf
   - assets/json/resume.json
   - AGENTS.md
@@ -320,6 +323,12 @@ enable_publication_badges:
 filtered_bibtex_keywords:
   [
     abbr,
+    anchor,
+    arxiv_label,
+    dataset,
+    model,
+    presentation,
+    resource,
     abstract,
     additional_info,
     altmetric,
@@ -348,7 +357,7 @@ filtered_bibtex_keywords:
   ]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
-max_author_limit: 3 # leave blank to always show all authors
+max_author_limit: 8 # leave blank to always show all authors
 more_authors_animation_delay: 10 # more authors are revealed on click using animation; smaller delay means faster animation
 
 # Enables publication thumbnails. If disabled, none of the publications will display thumbnails, even if specified in the bib entry.

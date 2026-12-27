@@ -1,20 +1,6 @@
 ---
-layout: page
+layout: section-redirect
 permalink: /publications/
-title: publications
-description: Papers and preprints, with links to project pages and research artifacts.
-nav: true
-nav_order: 2
+section: publications
+sitemap: false
 ---
-
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature -->
-
-{% include bib_search.liquid %}
-
-<div class="publications">
-
-{% bibliography %}
-
-</div>

@@ -1,8 +1,8 @@
 ---
-layout: post
-date: 2026-09-15 12:00:00+0000
-inline: true
-related_posts: false
+layout: section-redirect
+section: news
+sitemap: false
+date: 2025-05-01
 ---
 
-Explore [CoPA](https://copa-code-probe-adapt.pages.dev/), our work on how language agents test and revise code during play.
+[GAMEBoT](#gamebot) was accepted to **ACL 2025**.

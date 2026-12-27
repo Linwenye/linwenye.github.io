@@ -1,0 +1,19 @@
+---
+---
+{% assign home = '/' | relative_url | append: '#' | append: page.section %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ site.title }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="{{ '/' | absolute_url }}">
+    <meta http-equiv="refresh" content="0; url={{ home }}">
+  </head>
+  <body>
+    <a href="{{ home }}">
+      {{- site.title }} &middot; {% if page.section == 'cv' %}CV{% else %}{{ page.section | capitalize }}{% endif -%}
+    </a>
+  </body>
+</html>

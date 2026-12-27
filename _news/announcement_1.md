@@ -1,8 +1,8 @@
 ---
-layout: post
-date: 2026-03-02 12:00:00+0000
-inline: true
-related_posts: false
+layout: section-redirect
+section: news
+sitemap: false
+date: 2026-12-01
 ---
 
-[SPoT](https://arxiv.org/abs/2603.01683) is on arXiv. The [project page](https://spot-post-training.pages.dev/) includes the revised paper, code and model.
+[Surgical Post-Training (SPoT)](#spot) was accepted to **ICLR 2027**.
