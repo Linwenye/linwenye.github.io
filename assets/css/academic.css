@@ -357,7 +357,7 @@ footer {
     justify-content: space-between;
   }
   nav a {
-    font-size: clamp(0.79rem, 3.55vw, 0.93rem);
+    font-size: clamp(0.75rem, 3.55vw, 0.93rem);
   }
   #theme {
     margin-left: 0;
@@ -425,6 +425,11 @@ footer {
   }
   .resources {
     column-gap: 0.9rem;
+  }
+}
+@media (max-width: 380px) {
+  nav {
+    width: calc(100% - 1.5rem);
   }
 }
 @media print {
